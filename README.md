@@ -1,5 +1,9 @@
 # Temporal clustering and glutamate uptake
 
+[![Repository checks](https://github.com/vxxqv/bursty-glutamate-uptake-simulation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vxxqv/bursty-glutamate-uptake-simulation/actions/workflows/ci.yml)
+
+[Verification and examples](docs/verification.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
 Reproducible simulations for **Temporal Clustering of Glutamate Release Increases Extracellular Exposure in Recovery-Limited Uptake Regimes**.
 
 DOI: [10.5281/zenodo.22864139](https://doi.org/10.5281/zenodo.22864139)
